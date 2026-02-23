@@ -1,0 +1,80 @@
+.create-issue-container {
+  padding-top: 56px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.create-issue-row {
+  height: calc(100vh - 56px);
+}
+
+.create-issue-sidebar {
+  position: fixed;
+  top: 56px;
+  left: 0;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+  width: 16.666667%;
+}
+
+.create-issue-content {
+  background: #f5f6f7;
+  margin-left: 16.666667%;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+}
+
+.create-issue-title {
+  font-weight: 800;
+  color: #333;
+}
+
+.create-issue-form-container {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 0.25rem;
+  padding: 1rem;
+}
+
+.create-issue-label {
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.create-issue-textarea {
+  resize: none;
+}
+
+.create-issue-char-count {
+  font-size: 11px;
+  color: #6c757d;
+  text-align: right;
+  margin-top: 0.25rem;
+}
+
+.create-issue-btn {
+  font-weight: 800;
+  min-width: 100px;
+}
+
+.create-issue-reset-btn {
+  font-weight: 800;
+  min-width: 90px;
+}
+
+.create-issue-error-container {
+  padding-top: 80px;
+  text-align: center;
+}
+
+.create-issue-error-title {
+  color: #e05a5a;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.create-issue-hint-text {
+  font-size: 11px;
+  color: #666;
+  margin-top: 6px;
+}

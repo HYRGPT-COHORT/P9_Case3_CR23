@@ -1,0 +1,56 @@
+.create-project-container {
+  padding-top: 56px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.create-project-row {
+  height: calc(100vh - 56px);
+}
+
+.create-project-sidebar {
+  position: fixed;
+  top: 56px;
+  left: 0;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+  width: 16.666667%;
+}
+
+.create-project-content {
+  background: #f5f6f7;
+  margin-left: 16.666667%;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+}
+
+.create-project-title {
+  font-weight: 800;
+  color: #333;
+}
+
+.create-project-form-container {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 0.25rem;
+  padding: 1rem;
+}
+
+.create-project-label {
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.create-project-buttons {
+  gap: 10px;
+}
+
+.create-project-btn {
+  font-weight: 800;
+  min-width: 100px;
+}
+
+.create-project-reset-btn {
+  font-weight: 800;
+  min-width: 90px;
+}

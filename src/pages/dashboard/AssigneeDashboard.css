@@ -1,0 +1,89 @@
+.assignee-dashboard-container {
+  padding-top: 56px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.assignee-dashboard-row {
+  height: calc(100vh - 56px);
+}
+
+.assignee-dashboard-sidebar {
+  position: fixed;
+  top: 56px;
+  left: 0;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+  width: 16.666667%;
+}
+
+.assignee-dashboard-content {
+  background: #f5f6f7;
+  margin-left: 16.666667%;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+  padding-top: 32px;
+}
+
+.assignee-dashboard-inner {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.assignee-dashboard-page-title {
+  font-weight: 800;
+  color: #333;
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+.assignee-dashboard-card-wrapper {
+  color: #666;
+  font-weight: 700;
+}
+
+.assignee-dashboard-empty-container {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+.assignee-dashboard-empty-text {
+  color: #6d6e71;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.assignee-dashboard-scroll-container {
+  max-height: 520px;
+  overflow-y: auto;
+}
+
+
+.assignee-dashboard-title {
+  font-weight: 800;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.assignee-dashboard-loading {
+  text-align: center;
+  padding: 3rem;
+  color: #6c757d;
+}
+
+.assignee-dashboard-error {
+  text-align: center;
+  padding: 2rem;
+}
+
+.assignee-dashboard-empty {
+  text-align: center;
+  padding: 3rem;
+  color: #6c757d;
+}
+
+.assignee-dashboard-issues-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}

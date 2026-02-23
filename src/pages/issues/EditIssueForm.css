@@ -1,0 +1,71 @@
+.edit-issue-container {
+  padding-top: 56px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.edit-issue-row {
+  height: calc(100vh - 56px);
+}
+
+.edit-issue-sidebar {
+  position: fixed;
+  top: 56px;
+  left: 0;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+  width: 16.666667%;
+}
+
+.edit-issue-content {
+  background: #fff;
+  margin-left: 16.666667%;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+}
+
+.edit-issue-title {
+  font-weight: 800;
+  color: #333;
+}
+
+.edit-issue-form-container {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 0.25rem;
+  padding: 1rem;
+}
+
+.edit-issue-label {
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.edit-issue-btn {
+  font-weight: 800;
+  min-width: 100px;
+}
+
+.edit-issue-cancel-btn {
+  font-weight: 800;
+  min-width: 90px;
+}
+
+.edit-issue-page-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #333;
+}
+
+.edit-issue-form-wrapper {
+  color: #666;
+  font-weight: 700;
+}
+
+.edit-issue-label {
+  font-weight: 700;
+}
+
+.edit-issue-button-group {
+  gap: 10px;
+}

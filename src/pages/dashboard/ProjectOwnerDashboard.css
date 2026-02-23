@@ -1,0 +1,105 @@
+.dashboard-container {
+  padding-top: 56px;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.dashboard-row {
+  height: calc(100vh - 56px);
+}
+
+.dashboard-sidebar {
+  position: fixed;
+  top: 56px;
+  left: 0;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+  width: 16.666667%;
+}
+
+.dashboard-content {
+  background: #f5f6f7;
+  margin-left: 16.666667%;
+  height: calc(100vh - 56px);
+  overflow-y: auto;
+}
+
+.dashboard-title {
+  font-weight: 800;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.dashboard-loading {
+  text-align: center;
+  padding: 3rem;
+  color: #6c757d;
+}
+
+.dashboard-error {
+  text-align: center;
+  padding: 2rem;
+  color: #dc3545;
+}
+
+.dashboard-empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #6c757d;
+}
+
+.dashboard-projects-container {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 0.25rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-project-selector {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.dashboard-filters-container {
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 0.25rem;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-filter-label {
+  font-weight: 600;
+  font-size: 13px;
+  color: #555;
+}
+
+.dashboard-issues-header {
+  font-weight: 700;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.dashboard-issue-card {
+  margin-bottom: 1rem;
+}
+
+.dashboard-error-container {
+  padding-top: 80px;
+  text-align: center;
+}
+
+.dashboard-error-title {
+  color: #e05a5a;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.dashboard-scroll-container {
+  max-height: 520px;
+  overflow-y: auto;
+  margin-top: 0.5rem;
+}
